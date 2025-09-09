@@ -1,0 +1,48 @@
+
+
+.nav{
+    position: fixed;
+    top:0;
+    padding: 20px;
+    width: 100%;
+    height: 58px;
+    z-index: 100;
+
+
+    transition: all 0.3s ease-in;
+}
+/* .nav_black{
+    background-color: #111;
+} */
+.app{
+    background-color: black;
+   
+}
+.banner_fadebuttom{
+    height: 7.4rem;
+    background-image: linear-gradient(
+        180deg, transparent ,rgba(37,37,37,0.61), #111
+    );
+}.row_posters::-webkit-scrollbar{
+
+    display: none;
+}
+ 
+.row_poster{
+    max-height: 100px;
+    object-fit: contain;
+    margin-right: 10px;
+    width: 100%;
+    transition: transform 450ms;
+}
+.row_poster:hover{
+    transform: scale(1.08);
+    opacity: 1 ;
+}
+.row_posterlarge{
+    max-height: 250px;
+}
+.row_posterlarge:hover{
+    transform: scale(1.09);
+    opacity: 1;
+}
